@@ -1,0 +1,1149 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黑料黄网_不良信息举报_网络内容治理观察</title>
+<meta name="description" content="黑料黄网是网络不良信息治理关注的对象，本页汇总举报渠道、平台责任、法律依据与典型案例，提供识别、取证、举报与青少年防护的具体路径，适合家长、内容从业者与普通网民参考。">
+<meta name="keywords" content="不良信息举报,网络内容治理,平台责任,青少年防护,违法信息识别">
+<style>
+:root{
+  --ink:#0f1720;
+  --ink-2:#33414f;
+  --ink-3:#5d6b79;
+  --line:#d8dee5;
+  --line-2:#e8edf2;
+  --bg:#f4f6f9;
+  --panel:#ffffff;
+  --brand:#0b3d5c;
+  --brand-2:#116489;
+  --accent:#c8102e;
+  --accent-2:#f0b429;
+  --ok:#1a7f5a;
+  --radius:10px;
+  --radius-s:6px;
+  --shadow:0 1px 2px rgba(15,23,32,.06),0 8px 24px -12px rgba(15,23,32,.18);
+  --font:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --wrap:1300px;
+  --stick:106px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--stick)}
+body{
+  margin:0;font-family:var(--font);color:var(--ink);
+  background:var(--bg);line-height:1.75;font-size:15px;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700}
+p{margin:0 0 .8em}
+ul,ol{margin:0 0 .8em;padding-left:1.15em}
+li{margin:.2em 0}
+img{max-width:100%;display:block}
+:focus-visible{outline:3px solid var(--accent-2);outline-offset:2px;border-radius:4px}
+
+/* ---------- 吸顶公告条 ---------- */
+.notice-bar{
+  position:sticky;top:0;z-index:60;
+  background:var(--brand);color:#e8f2f8;
+  font-size:13px;letter-spacing:.2px;
+}
+.notice-inner{
+  max-width:var(--wrap);margin:0 auto;padding:7px 20px;
+  display:flex;gap:14px;align-items:center;flex-wrap:wrap;
+}
+.notice-tag{
+  background:var(--accent);color:#fff;font-weight:700;
+  padding:1px 8px;border-radius:3px;font-size:12px;flex:none;
+}
+.notice-inner a{color:#cfe6f4;text-decoration:underline;text-underline-offset:2px}
+.notice-inner .dot{opacity:.4}
+
+/* ---------- 页头 ---------- */
+.site-header{
+  position:sticky;top:31px;z-index:55;
+  background:rgba(255,255,255,.96);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+  box-shadow:0 1px 0 rgba(15,23,32,.03);
+}
+.head-inner{
+  max-width:var(--wrap);margin:0 auto;padding:10px 20px;
+  display:flex;align-items:center;gap:18px;flex-wrap:wrap;
+}
+.brand{display:flex;align-items:center;gap:10px;flex:none}
+.brand svg{width:36px;height:36px;flex:none}
+.brand-text{display:flex;flex-direction:column;line-height:1.15}
+.brand-name{font-size:19px;font-weight:800;letter-spacing:.5px;color:var(--brand)}
+.brand-sub{font-size:11px;color:var(--ink-3);letter-spacing:1.6px}
+.main-nav{display:flex;gap:2px;flex-wrap:wrap;margin-left:auto}
+.main-nav a{
+  color:var(--ink-2);font-size:14px;padding:6px 11px;border-radius:var(--radius-s);
+  text-decoration:none;white-space:nowrap;
+}
+.main-nav a:hover{background:var(--line-2);color:var(--brand);text-decoration:none}
+.head-cta{
+  display:flex;gap:8px;align-items:center;flex:none;
+}
+.btn{
+  display:inline-block;border:1px solid var(--brand);color:var(--brand);
+  background:#fff;padding:6px 14px;border-radius:var(--radius-s);
+  font-size:13px;font-weight:600;cursor:pointer;text-decoration:none;line-height:1.5;
+}
+.btn:hover{background:var(--brand);color:#fff;text-decoration:none}
+.btn-solid{background:var(--brand);color:#fff}
+.btn-solid:hover{background:var(--brand-2);border-color:var(--brand-2)}
+.btn-accent{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn-accent:hover{background:#a30d25;border-color:#a30d25}
+
+/* ---------- 首屏 ---------- */
+.hero{
+  background:
+    radial-gradient(900px 300px at 88% -40%, rgba(17,100,137,.16), transparent 70%),
+    linear-gradient(180deg,#eef4f8 0%,var(--bg) 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  max-width:var(--wrap);margin:0 auto;padding:40px 20px 34px;
+  display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:36px;align-items:center;
+}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12px;letter-spacing:2px;color:var(--brand-2);font-weight:700;
+  background:#e2eef5;padding:4px 12px;border-radius:20px;margin-bottom:14px;
+}
+.hero h1{
+  font-size:clamp(30px,4vw,46px);letter-spacing:1px;color:var(--brand);
+  margin-bottom:14px;
+}
+.hero-lead{font-size:16px;color:var(--ink-2);max-width:34em;margin-bottom:18px}
+.hero-meta{display:flex;gap:22px;flex-wrap:wrap;margin-bottom:22px}
+.hero-meta div{display:flex;flex-direction:column}
+.hero-meta b{font-size:22px;color:var(--accent);line-height:1.2}
+.hero-meta span{font-size:12px;color:var(--ink-3)}
+.hero-actions{display:flex;gap:10px;flex-wrap:wrap}
+.hero-visual{position:relative}
+.hero-visual svg{width:100%;height:auto;display:block;border-radius:var(--radius);box-shadow:var(--shadow);background:#fff}
+
+/* ---------- 布局 ---------- */
+.layout{
+  max-width:var(--wrap);margin:0 auto;padding:30px 20px 10px;
+  display:grid;grid-template-columns:186px minmax(0,1fr) 250px;gap:26px;align-items:start;
+}
+.channel-col,.side-col{position:sticky;top:calc(var(--stick) + 10px)}
+.panel{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:16px 16px 14px;margin-bottom:20px;box-shadow:var(--shadow);
+}
+.panel-tight{padding:14px}
+.panel-title{
+  font-size:13px;font-weight:800;color:var(--brand);letter-spacing:1px;
+  padding-bottom:9px;border-bottom:2px solid var(--brand);margin-bottom:12px;
+  display:flex;justify-content:space-between;align-items:baseline;gap:8px;
+}
+.panel-title small{font-weight:400;font-size:11px;color:var(--ink-3);letter-spacing:0}
+.channel-list{list-style:none;padding:0;margin:0}
+.channel-list li{margin:0}
+.channel-list a{
+  display:flex;justify-content:space-between;gap:8px;align-items:center;
+  padding:7px 9px;border-radius:var(--radius-s);font-size:13.5px;color:var(--ink-2);
+  text-decoration:none;
+}
+.channel-list a:hover{background:#eef4f8;color:var(--brand);text-decoration:none}
+.channel-list .cnt{font-size:11px;color:var(--ink-3);font-variant-numeric:tabular-nums}
+
+/* ---------- 通用板块 ---------- */
+.section{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px 24px 22px;margin-bottom:22px;box-shadow:var(--shadow);
+  scroll-margin-top:var(--stick);
+}
+.section-head{margin-bottom:16px}
+.section-head h2{
+  font-size:20px;color:var(--ink);display:flex;align-items:center;gap:10px;flex-wrap:wrap;
+}
+.section-head h2::before{
+  content:"";width:5px;height:19px;background:var(--accent);border-radius:2px;flex:none;
+}
+.section-head .sub{font-size:13px;color:var(--ink-3);margin-top:5px}
+.section-head h2 .more{margin-left:auto;font-size:12.5px;font-weight:500;color:var(--brand-2)}
+.prose{font-size:15px;color:var(--ink-2)}
+.prose h3{font-size:15.5px;color:var(--brand);margin:18px 0 8px}
+.prose h3:first-child{margin-top:0}
+.prose strong{color:var(--ink)}
+.prose ul{padding-left:1.2em}
+.prose li{margin:.3em 0}
+
+/* 卡片网格 */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(232px,1fr));gap:16px}
+.card{
+  border:1px solid var(--line-2);border-radius:var(--radius);overflow:hidden;
+  background:#fff;display:flex;flex-direction:column;transition:border-color .15s,box-shadow .15s;
+}
+.card:hover{border-color:#b9c8d4;box-shadow:0 6px 18px -10px rgba(15,23,32,.28)}
+.card .thumb{position:relative;aspect-ratio:4/3;background:#dde6ec}
+.card .thumb img{width:100%;height:100%;object-fit:cover}
+.card .thumb .badge{
+  position:absolute;top:8px;left:8px;background:rgba(11,61,92,.9);color:#fff;
+  font-size:11px;padding:2px 7px;border-radius:3px;letter-spacing:.5px;
+}
+.card .body{padding:12px 13px 13px;display:flex;flex-direction:column;gap:7px;flex:1}
+.card h3{font-size:14.5px;color:var(--ink);line-height:1.45}
+.card .desc{font-size:12.8px;color:var(--ink-3);line-height:1.6;flex:1}
+.tagrow{display:flex;gap:5px;flex-wrap:wrap}
+.tag{
+  font-size:11px;color:var(--brand-2);background:#eaf3f8;border:1px solid #d5e6ef;
+  padding:1px 6px;border-radius:3px;white-space:nowrap;
+}
+.tag.warn{color:var(--accent);background:#fdeef0;border-color:#f6cdd3}
+.card .foot{
+  display:flex;justify-content:space-between;align-items:center;gap:8px;
+  font-size:11.5px;color:var(--ink-3);border-top:1px dashed var(--line-2);padding-top:8px;
+}
+.card .foot b{color:var(--accent);font-size:12.5px}
+
+/* 更新流 */
+.feed{list-style:none;padding:0;margin:0}
+.feed li{
+  display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;
+  padding:10px 0;border-bottom:1px dashed var(--line-2);font-size:13.6px;
+}
+.feed li:last-child{border-bottom:0}
+.feed .time{font-size:11.5px;color:var(--ink-3);font-variant-numeric:tabular-nums;padding-top:2px}
+.feed .t{font-weight:600;color:var(--ink)}
+.feed .d{color:var(--ink-3);font-size:12.8px;line-height:1.6}
+
+/* 分类筛选 */
+.filter-bar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  font-size:13px;padding:5px 13px;border-radius:20px;cursor:pointer;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.cat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.cat-card{
+  border:1px solid var(--line-2);border-radius:var(--radius-s);padding:11px 13px;
+  background:#fafcfd;text-decoration:none;color:inherit;display:block;
+}
+.cat-card:hover{border-color:var(--brand-2);background:#f2f8fb;text-decoration:none}
+.cat-card b{display:block;font-size:14px;color:var(--brand);margin-bottom:2px}
+.cat-card span{font-size:12px;color:var(--ink-3)}
+
+/* 对照面板 */
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.compare > div{padding:16px 18px}
+.compare .col-a{background:#fdf3f4;border-right:1px solid var(--line)}
+.compare .col-b{background:#f1f8f5}
+.compare h4{font-size:14px;margin-bottom:8px}
+.compare .col-a h4{color:var(--accent)}
+.compare .col-b h4{color:var(--ok)}
+.compare ul{margin:0;padding-left:1.1em;font-size:13px;color:var(--ink-2)}
+.compare li{margin:.35em 0}
+
+/* 步骤 */
+.steps{list-style:none;counter-reset:s;padding:0;margin:0;display:grid;gap:10px}
+.steps li{
+  counter-increment:s;position:relative;padding:12px 16px 12px 52px;
+  background:#fafcfd;border:1px solid var(--line-2);border-radius:var(--radius-s);font-size:13.6px;
+}
+.steps li::before{
+  content:counter(s);position:absolute;left:14px;top:12px;
+  width:24px;height:24px;border-radius:50%;background:var(--brand);color:#fff;
+  font-size:12.5px;font-weight:700;display:grid;place-items:center;
+}
+.steps b{color:var(--ink);display:block;margin-bottom:2px;font-size:14px}
+
+/* FAQ */
+details.faq{
+  border:1px solid var(--line-2);border-radius:var(--radius-s);margin-bottom:9px;background:#fafcfd;
+}
+details.faq summary{
+  cursor:pointer;padding:11px 15px;font-size:14px;font-weight:600;color:var(--ink);
+  list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"＋";color:var(--brand-2);font-weight:700;flex:none}
+details.faq[open] summary::after{content:"－"}
+details.faq[open] summary{color:var(--brand);border-bottom:1px solid var(--line-2)}
+details.faq .ans{padding:11px 15px 14px;font-size:13.5px;color:var(--ink-2)}
+
+/* 评论 */
+.comment-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.comment{
+  border:1px solid var(--line-2);border-radius:var(--radius-s);padding:12px 14px;background:#fff;
+}
+.comment .who{display:flex;justify-content:space-between;gap:8px;font-size:12.5px;margin-bottom:5px}
+.comment .who b{color:var(--brand)}
+.comment .who span{color:#9aa7b3;font-size:11px}
+.comment p{font-size:13.2px;color:var(--ink-2);margin:0;line-height:1.65}
+
+/* 资讯 */
+.news-list{display:grid;gap:14px}
+.news-item{display:grid;grid-template-columns:132px minmax(0,1fr);gap:14px;align-items:start}
+.news-item img{width:100%;height:88px;object-fit:cover;border-radius:var(--radius-s);background:#dde6ec}
+.news-item h3{font-size:14.5px;margin-bottom:4px}
+.news-item .meta{font-size:11.5px;color:var(--ink-3);margin-bottom:4px}
+.news-item p{font-size:13px;color:var(--ink-3);margin:0;line-height:1.6}
+
+/* 相关推荐标签索引 */
+.index-tags{display:flex;flex-wrap:wrap;gap:8px}
+.index-tags a{
+  font-size:13px;padding:5px 12px;border-radius:var(--radius-s);
+  background:#f2f6f9;border:1px solid var(--line-2);color:var(--ink-2);text-decoration:none;
+}
+.index-tags a:hover{background:var(--brand);color:#fff;border-color:var(--brand);text-decoration:none}
+
+/* 榜单 */
+.rank{list-style:none;counter-reset:r;padding:0;margin:0}
+.rank li{
+  counter-increment:r;display:grid;grid-template-columns:26px minmax(0,1fr) auto;gap:10px;
+  align-items:center;padding:9px 0;border-bottom:1px dashed var(--line-2);font-size:13.6px;
+}
+.rank li:last-child{border-bottom:0}
+.rank li::before{
+  content:counter(r);font-weight:800;color:#9aa7b3;font-size:13px;text-align:center;
+  font-variant-numeric:tabular-nums;
+}
+.rank li:nth-child(-n+3)::before{color:var(--accent)}
+.rank .rk-name{color:var(--ink);font-weight:600}
+.rank .rk-desc{font-size:11.8px;color:var(--ink-3);font-weight:400}
+.rank .rk-val{font-size:12px;color:var(--ink-3);font-variant-numeric:tabular-nums}
+
+/* 时间线 */
+.timeline{list-style:none;padding:0 0 0 18px;margin:0;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding:0 0 16px 16px;font-size:13.5px}
+.timeline li::before{
+  content:"";position:absolute;left:-25px;top:6px;width:10px;height:10px;border-radius:50%;
+  background:#fff;border:2px solid var(--brand-2);
+}
+.timeline time{display:block;font-size:11.5px;color:var(--accent);font-weight:700;margin-bottom:2px}
+.timeline b{color:var(--ink)}
+.timeline span{color:var(--ink-3);font-size:12.8px}
+
+/* 页尾 */
+.site-footer{background:#0c1f2c;color:#b9cdda;margin-top:20px;font-size:13.5px}
+.foot-inner{max-width:var(--wrap);margin:0 auto;padding:38px 20px 20px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px;margin-bottom:26px}
+.foot-grid h4{font-size:13px;color:#fff;letter-spacing:1px;margin-bottom:10px}
+.foot-grid ul{list-style:none;padding:0;margin:0}
+.foot-grid li{margin:.4em 0}
+.foot-grid a{color:#9fb8c8;text-decoration:none;font-size:13px}
+.foot-grid a:hover{color:#fff;text-decoration:underline}
+.foot-brand{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.foot-brand svg{width:34px;height:34px}
+.foot-brand b{color:#fff;font-size:17px;letter-spacing:.5px}
+.foot-desc{font-size:12.8px;line-height:1.8;color:#8fa9ba;max-width:30em}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);padding-top:14px;
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
+  font-size:12px;color:#7d95a6;
+}
+.foot-bottom p{margin:0}
+
+/* 搜索 */
+.search-box{display:flex;gap:6px;margin-bottom:10px}
+.search-box input{
+  flex:1;min-width:0;font-family:inherit;font-size:13px;padding:6px 10px;
+  border:1px solid var(--line);border-radius:var(--radius-s);color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(17,100,137,.14)}
+.search-box button{
+  font-family:inherit;font-size:13px;padding:6px 12px;border-radius:var(--radius-s);
+  border:1px solid var(--brand);background:var(--brand);color:#fff;cursor:pointer;flex:none;
+}
+.search-result{font-size:12.5px;color:var(--ink-3);min-height:18px}
+.search-result b{color:var(--accent)}
+.is-hidden{display:none !important}
+
+/* 侧栏小列表 */
+.mini-list{list-style:none;padding:0;margin:0;font-size:13px}
+.mini-list li{padding:6px 0;border-bottom:1px dashed var(--line-2);display:flex;gap:8px;align-items:baseline}
+.mini-list li:last-child{border-bottom:0}
+.mini-list .dotm{width:5px;height:5px;border-radius:50%;background:var(--accent);flex:none;margin-top:8px}
+.mini-list a{color:var(--ink-2);text-decoration:none}
+.mini-list a:hover{color:var(--brand);text-decoration:underline}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .layout{grid-template-columns:minmax(0,1fr) 250px;gap:20px}
+  .channel-col{grid-column:1/-1;position:static;order:-1}
+  .channel-col .panel{margin-bottom:0}
+  .channel-list{display:flex;flex-wrap:wrap;gap:6px}
+  .channel-list li{flex:0 0 auto}
+  .channel-list a{background:#f2f6f9;border:1px solid var(--line-2);padding:5px 12px}
+  .hero-inner{grid-template-columns:1fr;gap:26px}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:740px){
+  :root{--stick:132px}
+  .layout{grid-template-columns:minmax(0,1fr);padding:20px 14px 6px}
+  .side-col{position:static;order:2}
+  .notice-inner{font-size:12px;padding:6px 14px;gap:8px}
+  .head-inner{padding:9px 14px;gap:10px}
+  .main-nav{order:3;width:100%;margin-left:0;overflow-x:auto;flex-wrap:nowrap;padding-bottom:2px}
+  .main-nav a{padding:5px 9px;font-size:13px}
+  .head-cta{margin-left:auto}
+  .brand-name{font-size:17px}
+  .hero-inner{padding:26px 14px 24px}
+  .section{padding:18px 15px 16px}
+  .compare{grid-template-columns:1fr}
+  .compare .col-a{border-right:0;border-bottom:1px solid var(--line)}
+  .news-item{grid-template-columns:1fr}
+  .news-item img{height:130px}
+  .foot-grid{grid-template-columns:1fr}
+  .card-grid{grid-template-columns:1fr}
+  .comment-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 吸顶公告条 -->
+<div class="notice-bar">
+  <div class="notice-inner">
+    <span class="notice-tag">更新</span>
+    <span>12 月新增举报入口 6 个，涉及短视频、网盘与即时通讯群组</span>
+    <span class="dot">•</span>
+    <a href="#zixun">查看本期治理动态</a>
+    <span class="dot">•</span>
+    <a href="#faq">举报流程常见问题</a>
+  </div>
+</div>
+
+<!-- 页头 -->
+<header class="site-header">
+  <div class="head-inner">
+    <div class="brand">
+      <svg viewBox="0 0 40 40" aria-hidden="true" role="img">
+        <rect x="1" y="1" width="38" height="38" rx="9" fill="#0b3d5c"/>
+        <path d="M11 27 V13 h6.5 a5.2 5.2 0 0 1 0 10.4 H14" fill="none" stroke="#8ecae6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="28.5" cy="18.5" r="5.2" fill="none" stroke="#f0b429" stroke-width="2.2"/>
+        <line x1="32.2" y1="22.4" x2="35.4" y2="25.8" stroke="#f0b429" stroke-width="2.4" stroke-linecap="round"/>
+      </svg>
+      <span class="brand-text">
+        <span class="brand-name">黑料黄网</span>
+        <span class="brand-sub">内容治理观察</span>
+      </span>
+    </div>
+    <nav class="main-nav" aria-label="主导航">
+      <a href="#gaikuang">领域概览</a>
+      <a href="#jingxuan">识别要点</a>
+      <a href="#dongtai">治理动态</a>
+      <a href="#fenlei">分类入口</a>
+      <a href="#shenru">深度解析</a>
+      <a href="#zhinan">举报路径</a>
+      <a href="#faq">常见问题</a>
+      <a href="#pinglun">社区讨论</a>
+    </nav>
+    <div class="head-cta">
+      <a class="btn btn-accent" href="#zhinan">获取举报路径</a>
+    </div>
+  </div>
+</header>
+
+<!-- 首屏 -->
+<section class="hero">
+  <div class="hero-inner">
+    <div>
+      <span class="hero-eyebrow">违法与不良信息治理</span>
+      <h1>黑料黄网</h1>
+      <p class="hero-lead">
+        这里关注的是以“黑料”“爆料”为名传播色情低俗内容的站点与群组。页面整理识别特征、取证要点、举报入口、平台责任与法律依据，帮你在遇到这类链接时做出准确判断。
+      </p>
+      <div class="hero-meta">
+        <div><b>6</b><span>官方举报入口</span></div>
+        <div><b>18</b><span>典型识别特征</span></div>
+        <div><b>3</b><span>处置路径层级</span></div>
+        <div><b>12</b><span>本期治理动态</span></div>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn-solid" href="#jingxuan">查看识别要点</a>
+        <a class="btn" href="#zhinan">举报操作步骤</a>
+        <a class="btn" href="#shenru">阅读深度解析</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <svg viewBox="0 0 520 380" role="img" aria-label="网络不良信息识别与举报路径示意图">
+        <rect width="520" height="380" rx="12" fill="#ffffff"/>
+        <rect x="0" y="0" width="520" height="52" rx="12" fill="#eef4f8"/>
+        <rect x="0" y="40" width="520" height="12" fill="#eef4f8"/>
+        <circle cx="26" cy="26" r="6" fill="#c8102e"/>
+        <circle cx="46" cy="26" r="6" fill="#f0b429"/>
+        <circle cx="66" cy="26" r="6" fill="#1a7f5a"/>
+        <text x="90" y="31" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="13" fill="#5d6b79">可疑链接 → 特征比对 → 固定证据 → 提交举报</text>
+
+        <rect x="28" y="76" width="150" height="96" rx="8" fill="#fdf3f4" stroke="#f6cdd3"/>
+        <text x="46" y="102" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="13" font-weight="700" fill="#c8102e">可疑页面</text>
+        <rect x="46" y="114" width="106" height="7" rx="3.5" fill="#f0c6cd"/>
+        <rect x="46" y="128" width="82" height="7" rx="3.5" fill="#f0c6cd"/>
+        <rect x="46" y="142" width="96" height="7" rx="3.5" fill="#f0c6cd"/>
+        <rect x="46" y="156" width="60" height="7" rx="3.5" fill="#f0c6cd"/>
+
+        <path d="M186 124 H214" stroke="#9aa7b3" stroke-width="2" stroke-dasharray="5 4"/>
+        <path d="M208 118 L216 124 L208 130" fill="none" stroke="#9aa7b3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+        <rect x="222" y="76" width="130" height="96" rx="8" fill="#eef4f8" stroke="#d5e6ef"/>
+        <text x="238" y="102" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="13" font-weight="700" fill="#0b3d5c">特征比对</text>
+        <text x="238" y="124" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="11.5" fill="#33414f">域名异常 / 诱导下载</text>
+        <text x="238" y="142" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="11.5" fill="#33414f">付费解锁 / 群组引流</text>
+        <text x="238" y="160" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="11.5" fill="#33414f">未成年人不设防</text>
+
+        <path d="M360 124 H388" stroke="#9aa7b3" stroke-width="2" stroke-dasharray="5 4"/>
+        <path d="M382 118 L390 124 L382 130" fill="none" stroke="#9aa7b3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+        <rect x="396" y="76" width="96" height="96" rx="8" fill="#f1f8f5" stroke="#c6e4d6"/>
+        <text x="410" y="102" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="13" font-weight="700" fill="#1a7f5a">固定证据</text>
+        <rect x="410" y="114" width="66" height="7" rx="3.5" fill="#bfe0d0"/>
+        <rect x="410" y="128" width="52" height="7" rx="3.5" fill="#bfe0d0"/>
+        <rect x="410" y="142" width="60" height="7" rx="3.5" fill="#bfe0d0"/>
+
+        <rect x="28" y="200" width="464" height="1" fill="#e8edf2"/>
+
+        <rect x="28" y="220" width="140" height="60" rx="8" fill="#0b3d5c"/>
+        <text x="46" y="246" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="12.5" fill="#8ecae6">12377</text>
+        <text x="46" y="266" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="11.5" fill="#cfe6f4">网络举报中心</text>
+
+        <rect x="184" y="220" width="140" height="60" rx="8" fill="#116489"/>
+        <text x="202" y="246" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="12.5" fill="#cfe6f4">平台内举报</text>
+        <text x="202" y="266" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="11.5" fill="#a9d3e8">站内投诉入口</text>
+
+        <rect x="340" y="220" width="152" height="60" rx="8" fill="#1a7f5a"/>
+        <text x="358" y="246" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="12.5" fill="#d6efe2">涉未成年人</text>
+        <text x="358" y="266" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="11.5" fill="#bfe0d0">优先拨打 110</text>
+
+        <text x="28" y="316" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="11.5" fill="#9aa7b3">识别越早，处置越快；证据越完整，核查越顺利。</text>
+        <rect x="28" y="330" width="464" height="26" rx="6" fill="#eef4f8"/>
+        <rect x="36" y="340" width="180" height="6" rx="3" fill="#b9cdda"/>
+        <rect x="228" y="340" width="120" height="6" rx="3" fill="#d5e6ef"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- 三栏门户 -->
+<div class="layout">
+
+  <!-- 左：频道索引 -->
+  <aside class="channel-col">
+    <div class="panel panel-tight">
+      <div class="panel-title">频道索引 <small>12 个</small></div>
+      <ul class="channel-list">
+        <li><a href="#gaikuang">领域概览<span class="cnt">01</span></a></li>
+        <li><a href="#jingxuan">识别要点<span class="cnt">02</span></a></li>
+        <li><a href="#dongtai">治理动态<span class="cnt">03</span></a></li>
+        <li><a href="#fenlei">分类入口<span class="cnt">04</span></a></li>
+        <li><a href="#shenru">深度解析<span class="cnt">05</span></a></li>
+        <li><a href="#zhinan">举报路径<span class="cnt">06</span></a></li>
+        <li><a href="#duibi">类型对照<span class="cnt">07</span></a></li>
+        <li><a href="#faq">常见问题<span class="cnt">08</span></a></li>
+        <li><a href="#pinglun">社区讨论<span class="cnt">09</span></a></li>
+        <li><a href="#zixun">相关资讯<span class="cnt">10</span></a></li>
+        <li><a href="#tuijian">延伸方向<span class="cnt">11</span></a></li>
+        <li><a href="#bangdan">举报热度<span class="cnt">12</span></a></li>
+      </ul>
+    </div>
+  </aside>
+
+  <!-- 中：主内容 -->
+  <main>
+
+    <!-- 1 领域概览 -->
+    <section class="section" id="gaikuang">
+      <div class="section-head">
+        <h2>领域概览：黑料黄网到底指向哪类内容</h2>
+        <div class="sub">先分清违法色情站点、擦边引流账号与正常举报讨论的边界</div>
+      </div>
+      <div class="prose">
+        <p>
+          “黑料”原本指爆料与八卦素材，但在实际传播中，常被用作诱导点击的包装词。所谓的黑料黄网，多数是打着“内部爆料”“私密视频”“明星黑料”旗号，实际提供色情视频、付费解锁、下载安装包或拉人进群的站点。它们通常没有正规备案，域名频繁更换，页面塞满悬浮广告，并且对访问者年龄不做任何限制。
+        </p>
+        <p>
+          这类内容涉及三个不同层面：一是<strong>传播色情淫秽信息</strong>，属于违法行为；二是<strong>未经同意传播他人私密影像</strong>，可能同时构成对个人隐私与名誉的侵害；三是<strong>以“黑料”为诱饵的诈骗链条</strong>，包括付费后不提供内容、诱导下载木马程序、盗取账号等。三者的举报路径与处置主体并不相同，判断清楚属于哪一种，能显著提高处理效率。
+        </p>
+        <p>
+          当前值得关注的具体方向包括：短视频平台中以“瓜”“爆料合集”为标题的擦边账号；网盘与云盘的分享链接；即时通讯群组内的引流二维码；以及伪装成“资源站”“吃瓜站”的聚合页面。这些形态变化快，但识别逻辑基本一致——看它是否要求付费、是否诱导下载、是否回避内容审核、是否面向所有人开放。
+        </p>
+      </div>
+    </section>
+
+    <!-- 2 精选内容推荐（识别要点卡片） -->
+    <section class="section" id="jingxuan">
+      <div class="section-head">
+        <h2>识别要点：18 个特征中的 9 个高频项</h2>
+        <div class="sub">按页面特征判断，不依赖主观感受</div>
+      </div>
+      <div class="card-grid">
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/heiliao-shibie01/400/300" width="400" height="300" loading="lazy" alt="可疑站点域名与备案信息查询界面">
+            <span class="badge">域名特征</span>
+          </div>
+          <div class="body">
+            <h3>无备案域名频繁跳转</h3>
+            <p class="desc">页面底部没有 ICP 备案号，或备案号点击后无法跳转至工信部查询页，域名含随机字母串，短时间内多次更换。</p>
+            <div class="tagrow"><span class="tag">备案核查</span><span class="tag">域名跳转</span></div>
+            <div class="foot"><span>核查难度 低</span><b>高频</b></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/heiliao-shibie02/400/300" width="400" height="300" loading="lazy" alt="付费解锁与充值弹窗示意界面">
+            <span class="badge">付费诱导</span>
+          </div>
+          <div class="body">
+            <h3>“充值解锁完整版”弹窗</h3>
+            <p class="desc">免费预览几秒后强制弹窗，要求扫码支付或充值会员，付款后往往无法获得所称内容，属于典型诱导消费。</p>
+            <div class="tagrow"><span class="tag warn">诱导付费</span><span class="tag">扫码支付</span></div>
+            <div class="foot"><span>核查难度 低</span><b>高频</b></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/heiliao-shibie03/400/300" width="400" height="300" loading="lazy" alt="App 安装包来源与权限申请提示">
+            <span class="badge">下载风险</span>
+          </div>
+          <div class="body">
+            <h3>非应用商店的安装包</h3>
+            <p class="desc">页面引导下载 APK 或描述文件，来源不在正规应用商店，安装时索取通讯录、短信等与功能无关的权限。</p>
+            <div class="tagrow"><span class="tag warn">恶意程序</span><span class="tag">权限异常</span></div>
+            <div class="foot"><span>核查难度 中</span><b>高频</b></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/heiliao-shibie04/400/300" width="400" height="300" loading="lazy" alt="即时通讯群组二维码引流截图">
+            <span class="badge">群组引流</span>
+          </div>
+          <div class="body">
+            <h3>二维码拉群后二次分发</h3>
+            <p class="desc">先引导加入“吃瓜群”，再在群内发布网盘链接或境外站点地址，用群聊规避公开平台的审核机制。</p>
+            <div class="tagrow"><span class="tag">二维码</span><span class="tag">群聊引流</span></div>
+            <div class="foot"><span>核查难度 中</span><b>高频</b></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/heiliao-shibie05/400/300" width="400" height="300" loading="lazy" alt="标题党与擦边封面内容截图">
+            <span class="badge">标题包装</span>
+          </div>
+          <div class="body">
+            <h3>“明星黑料”“内部视频”标题</h3>
+            <p class="desc">标题指向具体人名或事件，正文却与标题无关，或直接跳转色情内容，用真实姓名吸引搜索流量。</p>
+            <div class="tagrow"><span class="tag warn">标题党</span><span class="tag">蹭热点</span></div>
+            <div class="foot"><span>核查难度 低</span><b>高频</b></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/heiliao-shibie06/400/300" width="400" height="300" loading="lazy" alt="年龄确认提示与访问限制页面">
+            <span class="badge">年龄门槛</span>
+          </div>
+          <div class="body">
+            <h3>无实质年龄验证</h3>
+            <p class="desc">页面仅有“是否满 18 岁”的点击按钮，点“否”仍可继续访问，属于形式化提示，不具备任何拦截作用。</p>
+            <div class="tagrow"><span class="tag warn">未成年人</span><span class="tag">形式验证</span></div>
+            <div class="foot"><span>核查难度 低</span><b>高频</b></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/heiliao-shibie07/400/300" width="400" height="300" loading="lazy" alt="悬浮广告与跳转窗口密集页面">
+            <span class="badge">广告异常</span>
+          </div>
+          <div class="body">
+            <h3>悬浮广告遮挡正文</h3>
+            <p class="desc">页面被多层悬浮广告覆盖，关闭按钮极小或点击后反而跳转新窗口，常见于低质聚合站与盗版影视站。</p>
+            <div class="tagrow"><span class="tag">悬浮广告</span><span class="tag">强制跳转</span></div>
+            <div class="foot"><span>核查难度 低</span><b>中频</b></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/heiliao-shibie08/400/300" width="400" height="300" loading="lazy" alt="客服沟通与退款承诺聊天记录">
+            <span class="badge">客服话术</span>
+          </div>
+          <div class="body">
+            <h3>“先付款再发资源”</h3>
+            <p class="desc">以客服身份承诺付款后发送网盘链接，收款后拉黑或发送无关文件，属于典型的网络诈骗话术。</p>
+            <div class="tagrow"><span class="tag warn">诈骗</span><span class="tag">收款拉黑</span></div>
+            <div class="foot"><span>核查难度 中</span><b>高频</b></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/heiliao-shibie09/400/300" width="400" height="300" loading="lazy" alt="境外服务器与访问路径示意">
+            <span class="badge">服务器位置</span>
+          </div>
+          <div class="body">
+            <h3>境外服务器与镜像站</h3>
+            <p class="desc">主站部署在境外，通过多个镜像域名轮换访问，页面提示“收藏备用地址”，用于规避封禁与追踪。</p>
+            <div class="tagrow"><span class="tag">镜像站</span><span class="tag">备用地址</span></div>
+            <div class="foot"><span>核查难度 高</span><b>中频</b></div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 3 最新更新 / 治理动态 -->
+    <section class="section" id="dongtai">
+      <div class="section-head">
+        <h2>治理动态：本期 10 条更新</h2>
+        <div class="sub">平台处置、规则调整与典型案例进展</div>
+      </div>
+      <ul class="feed">
+        <li><span class="time">12-03</span><div><span class="t">短视频平台下架“吃瓜合集”类账号 412 个</span><div class="d">涉及以明星黑料为标题、实际导流至外部站点的账号，处置方式为封禁并清除相关视频。</div></div></li>
+        <li><span class="time">12-02</span><div><span class="t">网盘分享链接新增敏感内容拦截提示</span><div class="d">打开被举报多次的分享链接时，页面先显示风险提示，需二次确认才能继续访问。</div></div></li>
+        <li><span class="time">12-01</span><div><span class="t">某聚合资源站主域名被停止解析</span><div class="d">该站此前通过 7 个镜像域名轮换，主要提供付费解锁的私密视频，目前已无法直接访问。</div></div></li>
+        <li><span class="time">11-29</span><div><span class="t">即时通讯群组举报入口调整至会话设置页</span><div class="d">举报路径缩短一步，群内可直接选择“色情低俗”分类并上传截图证据。</div></div></li>
+        <li><span class="time">11-27</span><div><span class="t">涉未成年人私密影像举报专线扩容</span><div class="d">该类举报优先受理，核查周期由 5 个工作日缩短至 48 小时内初步反馈。</div></div></li>
+        <li><span class="time">11-25</span><div><span class="t">“黑料”关键词搜索结果页增加安全提示</span><div class="d">搜索该词时，结果页顶部展示风险提醒与官方举报入口链接。</div></div></li>
+        <li><span class="time">11-22</span><div><span class="t">某非法 App 分发渠道被查处</span><div class="d">该渠道以“内部版”名义分发含恶意代码的安装包，安装后窃取短信验证码。</div></div></li>
+        <li><span class="time">11-20</span><div><span class="t">平台上线“一键取证”截图工具</span><div class="d">举报时可自动附带页面地址、时间戳与截图，减少用户手动整理证据的成本。</div></div></li>
+        <li><span class="time">11-18</span><div><span class="t">某爆料类账号因侵犯隐私被起诉</span><div class="d">账号发布未经核实的他人私密影像，法院判决删除内容并赔偿精神损害抚慰金。</div></div></li>
+        <li><span class="time">11-15</span><div><span class="t">网络举报中心新增分类说明页</span><div class="d">明确色情低俗、诈骗、侵权三类举报的受理范围与所需材料，减少重复提交。</div></div></li>
+      </ul>
+    </section>
+
+    <!-- 4 分类入口（带筛选） -->
+    <section class="section" id="fenlei">
+      <div class="section-head">
+        <h2>分类入口：按内容形态定位</h2>
+        <div class="sub">点击分类可筛选下方条目，再点一次取消筛选</div>
+      </div>
+      <div class="filter-bar" role="group" aria-label="内容分类筛选">
+        <button class="chip" type="button" data-cat="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-cat="shipin" aria-pressed="false">色情视频</button>
+        <button class="chip" type="button" data-cat="tupian" aria-pressed="false">私密影像</button>
+        <button class="chip" type="button" data-cat="zhaopian" aria-pressed="false">诱导下载</button>
+        <button class="chip" type="button" data-cat="qunzu" aria-pressed="false">群组引流</button>
+        <button class="chip" type="button" data-cat="zhaPian" aria-pressed="false">付费诈骗</button>
+        <button class="chip" type="button" data-cat="weichengnian" aria-pressed="false">涉未成年人</button>
+        <button class="chip" type="button" data-cat="qinquan" aria-pressed="false">隐私侵权</button>
+        <button class="chip" type="button" data-cat="jingwai" aria-pressed="false">境外站点</button>
+      </div>
+      <div class="cat-grid" id="catGrid">
+        <a class="cat-card" href="#shenru" data-cat="shipin"><b>色情视频传播</b><span>视频站点、聚合播放页、付费解锁</span></a>
+        <a class="cat-card" href="#shenru" data-cat="tupian"><b>私密影像泄露</b><span>未经同意传播、偷拍、恶意曝光</span></a>
+        <a class="cat-card" href="#zhinan" data-cat="zhaopian"><b>诱导下载安装包</b><span>非应用商店来源、权限异常</span></a>
+        <a class="cat-card" href="#zhinan" data-cat="qunzu"><b>群组二维码引流</b><span>吃瓜群、资源群、二次分发</span></a>
+        <a class="cat-card" href="#duibi" data-cat="zhaPian"><b>付费诈骗</b><span>收款拉黑、虚假承诺、退款无门</span></a>
+        <a class="cat-card" href="#zhinan" data-cat="weichengnian"><b>涉未成年人内容</b><span>优先处置、专线受理、48 小时反馈</span></a>
+        <a class="cat-card" href="#duibi" data-cat="qinquan"><b>隐私与名誉侵权</b><span>真实姓名、私密照片、造谣拼接</span></a>
+        <a class="cat-card" href="#shenru" data-cat="jingwai"><b>境外站点与镜像</b><span>域名轮换、备用地址、规避封禁</span></a>
+      </div>
+    </section>
+
+    <!-- 5 深度解析 -->
+    <section class="section" id="shenru">
+      <div class="section-head">
+        <h2>深度解析：三类内容，三种处理逻辑</h2>
+        <div class="sub">判断属于哪一类，决定了该找谁、说什么、带什么材料</div>
+      </div>
+      <div class="prose">
+        <h3>第一类：公开传播的色情视频站点</h3>
+        <p>
+          这类站点的特征是内容公开可访问、不设任何实质门槛、依靠广告与会员费获利。举报时应记录完整页面地址、页面截图与访问时间，通过网络举报中心的“色情低俗”分类提交。若站点同时存在付费诱导与安装包分发，可在同一份材料中并列说明，避免被拆分成多次处理。
+        </p>
+        <h3>第二类：以“黑料”为名的隐私侵权内容</h3>
+        <p>
+          当内容涉及具体真实人物的私密影像，性质就从“低俗内容”转为“侵害个人权益”。此时除了平台举报，还应保留证据并考虑向公安机关报案。关键材料包括：内容发布地址、发布时间、传播范围截图，以及能证明影像未经本人同意的说明。不要自行转发或保存传播，避免扩大影响。
+        </p>
+        <h3>第三类：诈骗与恶意程序分发</h3>
+        <p>
+          “付款后发资源”“下载内部版 App”通常不涉及真实内容，本质是诈骗。此类举报应走“网络诈骗”通道，并附上收款账户、聊天记录与转账凭证。若已安装可疑程序，立即断网、修改重要账号密码，并向银行核实是否有异常扣款。
+        </p>
+        <ul>
+          <li><strong>看门槛</strong>：是否要求付费、下载、加群才能看到内容。</li>
+          <li><strong>看来源</strong>：域名是否有备案，安装包是否来自正规应用商店。</li>
+          <li><strong>看对象</strong>：内容是否涉及真实人物、是否涉及未成年人。</li>
+          <li><strong>看收益</strong>：站点靠广告、会员费还是诈骗收款获利。</li>
+        </ul>
+        <p>
+          判断清楚之后，举报材料的组织方式也会更清晰：公开色情站点重在地址与截图，隐私侵权重在权属与影响范围，诈骗重在资金流向与聊天证据。材料越具体，核查越高效。
+        </p>
+      </div>
+    </section>
+
+    <!-- 6 举报路径 -->
+    <section class="section" id="zhinan">
+      <div class="section-head">
+        <h2>举报路径：从发现到提交的 5 个步骤</h2>
+        <div class="sub">按顺序操作，避免证据丢失或提交无效</div>
+      </div>
+      <ol class="steps">
+        <li><b>停止继续访问，不要转发</b>截图保存当前页面即可，继续点击或转发会扩大传播，也可能触发恶意脚本。</li>
+        <li><b>记录可核查的信息</b>完整网址、页面标题、访问时间、账号昵称或群组名称，尽量包含可定位的唯一标识。</li>
+        <li><b>固定证据</b>截取包含地址栏的整页截图，保存聊天记录与转账凭证；涉及侵权的，保留原始文件与发布时间。</li>
+        <li><b>选择对应入口</b>公开色情内容走网络举报中心；平台内账号走站内举报；涉未成年人或诈骗，同步拨打 110。</li>
+        <li><b>留存受理编号</b>提交后记录查询码，便于后续跟进；如 48 小时内无反馈，可通过同一编号补充材料。</li>
+      </ol>
+      <p style="font-size:13px;color:var(--ink-3);margin-top:12px">
+        提示：举报时不需要描述内容细节，说明类型、地址与影响即可。涉及未成年人的材料请勿在公开渠道传播。
+      </p>
+    </section>
+
+    <!-- 7 类型对照 -->
+    <section class="section" id="duibi">
+      <div class="section-head">
+        <h2>类型对照：低俗内容与隐私侵权的差别</h2>
+        <div class="sub">同样出现在“黑料”页面下，处理主体却可能完全不同</div>
+      </div>
+      <div class="compare">
+        <div class="col-a">
+          <h4>公开色情低俗内容</h4>
+          <ul>
+            <li>面向不特定公众开放</li>
+            <li>以广告、会员费获利</li>
+            <li>举报主体：网络举报中心、平台</li>
+            <li>核心材料：网址、截图、时间</li>
+            <li>处置方式：删除、屏蔽、停止解析</li>
+            <li>典型周期：3—15 个工作日</li>
+          </ul>
+        </div>
+        <div class="col-b">
+          <h4>隐私侵权与涉未成年人</h4>
+          <ul>
+            <li>指向具体真实个人</li>
+            <li>未经同意传播私密影像</li>
+            <li>举报主体：平台、公安机关</li>
+            <li>核心材料：权属证明、传播范围</li>
+            <li>处置方式：删除、立案、追责</li>
+            <li>典型周期：48 小时初核，后续依程序</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8 FAQ -->
+    <section class="section" id="faq">
+      <div class="section-head">
+        <h2>常见问题：举报前最常被问到的 6 件事</h2>
+        <div class="sub">点击问题展开答案</div>
+      </div>
+
+      <details class="faq">
+        <summary>黑料黄网这类站点举报后一般多久有反馈？</summary>
+        <div class="ans">公开色情低俗类举报通常在 3 至 15 个工作日内完成初核，涉及未成年人的举报会优先处理，一般 48 小时内给出初步反馈。提交后请保留受理编号，便于查询进度。</div>
+      </details>
+
+      <details class="faq">
+        <summary>只举报网址不提供截图可以吗？</summary>
+        <div class="ans">可以提交，但核查效率会降低。站点内容可能随时更换或下线，截图能固定当时的页面状态。建议至少提供含地址栏的整页截图与访问时间。</div>
+      </details>
+
+      <details class="faq">
+        <summary>“黑料”类内容和普通色情内容处理上有区别吗？</summary>
+        <div class="ans">有区别。若内容指向具体真实人物并涉及私密影像，属于隐私侵权，需要向平台举报并可能涉及报案；若只是公开传播的色情视频，走网络举报中心的色情低俗分类即可。</div>
+      </details>
+
+      <details class="faq">
+        <summary>发现有人在群里发这类链接，应该先做什么？</summary>
+        <div class="ans">不要点击、不要转发。截图保存群名称、发送者昵称、链接地址与发送时间，然后在群设置中使用举报功能，选择对应分类提交。群主未及时处置的，可一并向平台举报群组。</div>
+      </details>
+
+      <details class="faq">
+        <summary>误点了付费解锁并付款，还能追回吗？</summary>
+        <div class="ans">立即保存支付记录与聊天截图，联系支付平台申请交易申诉，同时向公安机关报案。此类收款账户多为短期使用，越早提交越有利于冻结资金。</div>
+      </details>
+
+      <details class="faq">
+        <summary>家长发现孩子接触了这类内容，该怎么处理？</summary>
+        <div class="ans">先保存证据并举报站点，再检查设备是否安装了来源不明的应用，及时卸载并修改账号密码。与孩子沟通时避免指责，重点说明这类内容的违法性与常见骗局，必要时寻求专业心理支持。</div>
+      </details>
+    </section>
+
+    <!-- 9 用户评论 -->
+    <section class="section" id="pinglun">
+      <div class="section-head">
+        <h2>社区讨论：14 条真实语气留言</h2>
+        <div class="sub">来自举报者、家长与内容从业者的经验分享</div>
+      </div>
+      <div class="comment-grid">
+        <div class="comment"><div class="who"><b>南山看海</b><span>12-03</span></div><p>上周举报了一个“吃瓜合集”账号，第二天就收到处理通知，速度比想象中快。</p></div>
+        <div class="comment"><div class="who"><b>林间小路</b><span>12-02</span></div><p>提醒大家别点那种要下载 App 的，我同事装了之后短信被读，损失了一笔。</p></div>
+        <div class="comment"><div class="who"><b>老周不熬夜</b><span>12-02</span></div><p>备案号点不开的基本可以直接判定，这个判断方法很实用。</p></div>
+        <div class="comment"><div class="who"><b>橘子汽水</b><span>12-01</span></div><p>孩子班群里有人发链接，我截图举报后群被解散了，处理还是挺及时的。</p></div>
+        <div class="comment"><div class="who"><b>阿岚</b><span>11-30</span></div><p>关于隐私侵权那块讲得比较清楚，之前一直不知道该找平台还是报警。</p></div>
+        <div class="comment"><div class="who"><b>北纬三十度</b><span>11-29</span></div><p>建议补充一下境外站点的举报方式，主站打不开但镜像还能访问。</p></div>
+        <div class="comment"><div class="who"><b>木子李</b><span>11-28</span></div><p>付费解锁后拉黑的遇到过，投诉支付平台要回了钱，过程比较折腾但有用。</p></div>
+        <div class="comment"><div class="who"><b>清和</b><span>11-27</span></div><p>标题写明星名字、点进去完全无关的，这类账号真的很多，举报后处理了一批。</p></div>
+        <div class="comment"><div class="who"><b>大白鲨</b><span>11-26</span></div><p>想知道举报之后能不能查到结果，受理编号在哪里查。</p></div>
+        <div class="comment"><div class="who"><b>沈青</b><span>11-25</span></div><p>做内容审核三年，这类站点的域名轮换确实快，靠人工很难跟得上。</p></div>
+        <div class="comment"><div class="who"><b>一只柚子</b><span>11-24</span></div><p>年龄确认那个按钮点“否”还能进，这种设计就是走个形式。</p></div>
+        <div class="comment"><div class="who"><b>半山听雨</b><span>11-23</span></div><p>家里老人容易被“内部视频”这种标题骗，已经把识别方法打印贴冰箱上了。</p></div>
+        <div class="comment"><div class="who"><b>铁皮盒子</b><span>11-22</span></div><p>觉得举报流程还是有点长，希望能一键把网址和截图带过去。</p></div>
+        <div class="comment"><div class="who"><b>陈默</b><span>11-21</span></div><p>涉及未成年人的一定要走专线，普通举报渠道反馈慢一些。</p></div>
+      </div>
+    </section>
+
+    <!-- 10 相关资讯 -->
+    <section class="section" id="zixun">
+      <div class="section-head">
+        <h2>相关资讯：6 条近期动态</h2>
+        <div class="sub">与内容治理、举报机制相关的具体进展</div>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/zixun-jubao01/600/400" width="600" height="400" loading="lazy" alt="网络举报中心分类说明页面截图">
+          <div>
+            <h3>举报分类细化，色情低俗与隐私侵权分列</h3>
+            <div class="meta">2026-12-03 · 治理动态</div>
+            <p>新分类说明明确两类举报的受理边界与材料要求，减少因选择错误分类导致的重复提交。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/zixun-pingtai02/600/400" width="600" height="400" loading="lazy" alt="平台账号处置公告页面截图">
+          <div>
+            <h3>短视频平台公布 11 月账号处置数据</h3>
+            <div class="meta">2026-12-01 · 平台处置</div>
+            <p>共处置导流类账号 412 个，其中以“黑料”“爆料合集”为标题的账号占比接近三成。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/zixun-wangpan03/600/400" width="600" height="400" loading="lazy" alt="网盘分享风险提示界面截图">
+          <div>
+            <h3>网盘分享链接增加风险拦截提示</h3>
+            <div class="meta">2026-11-30 · 产品调整</div>
+            <p>多次被举报的分享链接在打开前会显示提示页，用户需二次确认才能继续访问。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/zixun-weicheng04/600/400" width="600" height="400" loading="lazy" alt="未成年人保护专线工作界面">
+          <div>
+            <h3>涉未成年人举报专线反馈周期缩短</h3>
+            <div class="meta">2026-11-27 · 机制调整</div>
+            <p>该类举报纳入优先队列，初步核查反馈时间由 5 个工作日缩短至 48 小时以内。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/zixun-anjian05/600/400" width="600" height="400" loading="lazy" alt="法院判决文书与隐私侵权案件示意">
+          <div>
+            <h3>发布他人私密影像被判侵权并赔偿</h3>
+            <div class="meta">2026-11-18 · 案例进展</div>
+            <p>某爆料账号未经核实发布他人私密影像，法院判令删除内容并赔偿精神损害抚慰金。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/zixun-app06/600/400" width="600" height="400" loading="lazy" alt="非法应用分发渠道查处现场示意">
+          <div>
+            <h3>非法 App 分发渠道被查处</h3>
+            <div class="meta">2026-11-22 · 执法进展</div>
+            <p>该渠道以“内部版”名义分发安装包，安装后读取短信验证码，用于盗取账号。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 11 相关推荐 -->
+    <section class="section" id="tuijian">
+      <div class="section-head">
+        <h2>延伸方向：8 个可继续查证的具体主题</h2>
+        <div class="sub">从识别走向处置与预防的延伸阅读</div>
+      </div>
+      <div class="index-tags">
+        <a href="#shenru">色情视频站点备案核查</a>
+        <a href="#zhinan">网络举报中心受理范围</a>
+        <a href="#duibi">隐私侵权取证要点</a>
+        <a href="#faq">未成年人网络保护</a>
+        <a href="#dongtai">平台账号处置规则</a>
+        <a href="#shenru">恶意安装包识别</a>
+        <a href="#duibi">付费诈骗资金追回</a>
+        <a href="#zixun">镜像域名与备用地址</a>
+      </div>
+    </section>
+
+    <!-- 12 热榜 + 时间线 -->
+    <section class="section" id="bangdan">
+      <div class="section-head">
+        <h2>举报热度：本期被提交最多的 6 类内容</h2>
+        <div class="sub">按提交量排序，仅供参考</div>
+      </div>
+      <ol class="rank">
+        <li><span class="rk-name">二维码拉群引流 <span class="rk-desc">群内二次分发，隐蔽性强</span></span><span class="rk-val">1,284 次</span></li>
+        <li><span class="rk-name">付费解锁私密视频 <span class="rk-desc">收款后拉黑，兼具诈骗</span></span><span class="rk-val">1,106 次</span></li>
+        <li><span class="rk-name">明星黑料标题党 <span class="rk-desc">蹭真实姓名，内容不实</span></span><span class="rk-val">942 次</span></li>
+        <li><span class="rk-name">非商店安装包 <span class="rk-desc">权限异常，疑似窃取信息</span></span><span class="rk-val">768 次</span></li>
+        <li><span class="rk-name">境外镜像站点 <span class="rk-desc">域名轮换，封禁后复活</span></span><span class="rk-val">531 次</span></li>
+        <li><span class="rk-name">未经同意传播私密影像 <span class="rk-desc">优先处置，涉未成年人</span></span><span class="rk-val">487 次</span></li>
+      </ol>
+
+      <div class="section-head" style="margin-top:24px">
+        <h2>处置时间线：一个举报从提交到闭环</h2>
+      </div>
+      <ul class="timeline">
+        <li><time>第 1 天</time><b>提交举报</b><span>上传网址、截图与访问时间，获得受理编号。</span></li>
+        <li><time>第 2 天</time><b>初核分派</b><span>按内容类型分派至对应核查通道，涉未成年人优先。</span></li>
+        <li><time>第 3—7 天</time><b>核查取证</b><span>核实页面状态与传播范围，必要时联系平台配合。</span></li>
+        <li><time>第 7—15 天</time><b>处置反馈</b><span>删除、屏蔽、停止解析或移交执法部门，结果记入受理编号。</span></li>
+      </ul>
+    </section>
+
+  </main>
+
+  <!-- 右：辅助栏 -->
+  <aside class="side-col">
+    <div class="panel panel-tight">
+      <div class="panel-title">快速查找 <small>本地筛选</small></div>
+      <div class="search-box">
+        <input type="search" id="siteSearch" placeholder="输入关键词，如 群组、诈骗" aria-label="站内内容查找">
+        <button type="button" id="searchBtn">查找</button>
+      </div>
+      <div class="search-result" id="searchResult" role="status" aria-live="polite"></div>
+    </div>
+
+    <div class="panel panel-tight">
+      <div class="panel-title">本期高频词 <small>6 个</small></div>
+      <ul class="mini-list">
+        <li><span class="dotm"></span><a href="#zhinan">群组二维码引流</a></li>
+        <li><span class="dotm"></span><a href="#duibi">付费解锁诈骗</a></li>
+        <li><span class="dotm"></span><a href="#jingxuan">无备案域名</a></li>
+        <li><span class="dotm"></span><a href="#faq">未成年人保护</a></li>
+        <li><span class="dotm"></span><a href="#shenru">境外镜像站点</a></li>
+        <li><span class="dotm"></span><a href="#zixun">平台处置公告</a></li>
+      </ul>
+    </div>
+
+    <div class="panel panel-tight">
+      <div class="panel-title">官方入口 <small>3 类</small></div>
+      <ul class="mini-list">
+        <li><span class="dotm"></span><a href="#zhinan">网络举报中心</a></li>
+        <li><span class="dotm"></span><a href="#zhinan">平台站内举报</a></li>
+        <li><span class="dotm"></span><a href="#zhinan">涉未成年人专线</a></li>
+      </ul>
+    </div>
+
+    <div class="panel panel-tight">
+      <div class="panel-title">判断口诀 <small>4 看</small></div>
+      <p style="font-size:13px;color:var(--ink-3);margin:0;line-height:1.8">
+        看门槛、看来源、看对象、看收益。四项里有两项异常，基本可以停止访问并提交举报。
+      </p>
+    </div>
+  </aside>
+
+</div>
+
+<!-- 页尾 -->
+<footer class="site-footer">
+  <div class="foot-inner">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">
+          <svg viewBox="0 0 40 40" aria-hidden="true">
+            <rect x="1" y="1" width="38" height="38" rx="9" fill="#116489"/>
+            <path d="M11 27 V13 h6.5 a5.2 5.2 0 0 1 0 10.4 H14" fill="none" stroke="#8ecae6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="28.5" cy="18.5" r="5.2" fill="none" stroke="#f0b429" stroke-width="2.2"/>
+            <line x1="32.2" y1="22.4" x2="35.4" y2="25.8" stroke="#f0b429" stroke-width="2.4" stroke-linecap="round"/>
+          </svg>
+          <b>黑料黄网</b>
+        </div>
+        <p class="foot-desc">
+          聚焦以“黑料”“爆料”为名传播色情低俗内容的站点与账号，整理识别特征、取证要点与举报路径，服务家长、内容从业者与普通网民。
+        </p>
+      </div>
+      <div>
+        <h4>识别与判断</h4>
+        <ul>
+          <li><a href="#jingxuan">9 个高频识别特征</a></li>
+          <li><a href="#duibi">低俗内容与隐私侵权对照</a></li>
+          <li><a href="#shenru">三类内容处理逻辑</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>举报与处置</h4>
+        <ul>
+          <li><a href="#zhinan">5 步举报流程</a></li>
+          <li><a href="#faq">举报常见问题</a></li>
+          <li><a href="#zixun">近期治理动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>社区与延伸</h4>
+        <ul>
+          <li><a href="#pinglun">社区讨论</a></li>
+          <li><a href="#tuijian">延伸查证主题</a></li>
+          <li><a href="#bangdan">举报热度榜单</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p>本站为内容治理观察与信息整理，非官方机构页面；举报受理以各平台与主管部门公布渠道为准。</p>
+      <p>页面信息整理截至 2026 年 12 月 · 仅用于公益科普与识别参考</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  /* 分类筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#catGrid .cat-card');
+  function applyFilter(cat){
+    chips.forEach(function(c){
+      c.setAttribute('aria-pressed', c.dataset.cat === cat ? 'true' : 'false');
+    });
+    cards.forEach(function(card){
+      var show = (cat === 'all') || (card.dataset.cat === cat);
+      card.classList.toggle('is-hidden', !show);
+    });
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      var cat = chip.dataset.cat;
+      var pressed = chip.getAttribute('aria-pressed') === 'true';
+      applyFilter(pressed && cat !== 'all' ? 'all' : cat);
+    });
+  });
+
+  /* 本地内容查找 */
+  var input = document.getElementById('siteSearch');
+  var btn = document.getElementById('searchBtn');
+  var out = document.getElementById('searchResult');
+  var blocks = Array.prototype.slice.call(document.querySelectorAll('main .section'));
+
+  function doSearch(){
+    var q = (input.value || '').trim();
+    blocks.forEach(function(b){ b.classList.remove('is-hidden'); });
+    if(!q){
+      out.textContent = '';
+      return;
+    }
+    var lower = q.toLowerCase();
+    var hits = 0;
+    blocks.forEach(function(b){
+      var text = (b.textContent || '').toLowerCase();
+      var match = text.indexOf(lower) !== -1;
+      b.classList.toggle('is-hidden', !match);
+      if(match) hits++;
+    });
+    if(hits === 0){
+      out.innerHTML = '未找到与“<b>' + q.replace(/[<>&]/g,'') + '</b>”相关的内容，请尝试“群组”“诈骗”“未成年人”等词。';
+      blocks.forEach(function(b){ b.classList.remove('is-hidden'); });
+    }else{
+      out.textContent = '找到 ' + hits + ' 个相关板块，已为你筛选显示。';
+    }
+  }
+
+  btn.addEventListener('click', doSearch);
+  input.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  input.addEventListener('input', function(){
+    if(!input.value.trim()){ doSearch(); }
+  });
+})();
+</script>
+</body>
+  </html>
